@@ -930,15 +930,21 @@
         "maturityDate": "2027-09-14",
         "payments": [
           {
-            "period": "",
+            "period": "2027年3月",
             "type": "confirmed",
             "amount": 0,
-            "date": ""
+            "date": "2027-03-14"
+          },
+          {
+            "period": "2027年9月",
+            "type": "confirmed",
+            "amount": 0,
+            "date": "2027-09-14"
           }
         ]
       }
     ],
     "usdHkdRate": 7.78
   },
-  "lastSync": "2026-12-01T14:46:13.354Z"
+  "lastSync": "2026-12-01T14:48:27.350Z"
 }
