@@ -576,7 +576,7 @@
       "VXUS": {
         "name": "VXUS",
         "code": "VXUS",
-        "shares": 14,
+        "shares": 17,
         "dividends": [
           {
             "period": "3月",
@@ -604,7 +604,7 @@
             "type": "predicted",
             "amount": 0.25,
             "date": "2026-12-25",
-            "shares": 9
+            "shares": 17
           }
         ],
         "currency": "USD"
@@ -927,5 +927,5 @@
     ],
     "usdHkdRate": 7.78
   },
-  "lastSync": "2026-12-01T12:41:01.894Z"
+  "lastSync": "2026-12-01T13:34:26.403Z"
 }
