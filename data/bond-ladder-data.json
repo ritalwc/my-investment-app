@@ -58,5 +58,15 @@
     "purchasePrice": 3953.76,
     "couponRate": 4.5,
     "type": "國債"
+  },
+  {
+    "id": "mx4swbojlquze99slk",
+    "purchaseDate": "2026-12-01",
+    "name": "CAT CORP 1.1SEP14'27",
+    "maturityDate": "2027-09-14",
+    "faceValue": 1000,
+    "purchasePrice": 971.76,
+    "couponRate": 1.1,
+    "type": "公司債"
   }
 ]
