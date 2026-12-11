@@ -756,6 +756,12 @@
         "principal": 62278.55,
         "maturityDate": "2026-12-11",
         "interest": 535.25
+      },
+      {
+        "currency": "USD",
+        "principal": 62813.8,
+        "maturityDate": "2027-03-11",
+        "interest": 659.54
       }
     ],
     "bonds": [
@@ -946,5 +952,5 @@
     ],
     "usdHkdRate": 7.78
   },
-  "lastSync": "2026-12-01T14:48:27.350Z"
+  "lastSync": "2026-12-11T01:06:13.033Z"
 }
