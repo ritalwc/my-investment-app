@@ -441,6 +441,13 @@
             "amount": 0.11,
             "date": "2026-12-09",
             "shares": 3300
+          },
+          {
+            "period": "每月股息",
+            "type": "confirmed",
+            "amount": 0.11,
+            "date": "2027-01-12",
+            "shares": 3300
           }
         ],
         "currency": "HKD"
@@ -532,6 +539,13 @@
             "type": "confirmed",
             "amount": 0.0119,
             "date": "2026-12-12",
+            "shares": 1500
+          },
+          {
+            "period": "每月股息",
+            "type": "confirmed",
+            "amount": 0.0117,
+            "date": "2027-01-12",
             "shares": 1500
           }
         ],
@@ -952,5 +966,5 @@
     ],
     "usdHkdRate": 7.78
   },
-  "lastSync": "2026-12-11T01:13:53.657Z"
+  "lastSync": "2026-12-17T02:06:54.683Z"
 }
